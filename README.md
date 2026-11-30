@@ -1,74 +1,117 @@
 # IT Support & Troubleshooting Portfolio
 
-A practical IT Support portfolio documenting hands-on troubleshooting exercises, Windows administration tasks, network diagnostics, and common technical support scenarios.
+A practical IT Support portfolio focused on Windows troubleshooting, network diagnostics, system administration fundamentals, and hands-on technical exercises.
 
-The purpose of this repository is to demonstrate practical troubleshooting skills through structured investigations, command-line diagnostics, documented findings, and evidence from real test environments.
+This repository documents practical assessments and controlled lab simulations designed to demonstrate my understanding of common IT Support and Help Desk tasks, troubleshooting methodologies, and Windows diagnostic tools.
+
+The goal is to build practical skills, document technical findings, and create a structured reference for future troubleshooting tasks.
 
 ---
 
-## Project Overview
+## 🎯 Project Objectives
 
-This repository contains a collection of IT support troubleshooting case studies performed in a Windows environment.
+- Practice common IT Support and Help Desk troubleshooting scenarios.
+- Develop practical Windows troubleshooting and diagnostic skills.
+- Understand network configuration and connectivity fundamentals.
+- Gain experience using CMD, PowerShell, and Windows built-in tools.
+- Document investigation steps, findings, and possible resolutions.
+- Build a reusable technical reference for frequently used Windows commands.
 
-Each case study follows a structured troubleshooting approach:
+## 🛠️ Skills & Technologies
 
-1. Problem Description
-2. Symptoms and Observations
-3. Investigation and Diagnostic Commands
-4. Findings and Root Cause Assessment
-5. Resolution or Recommended Actions
-6. Evidence and Documentation
+| Category | Skills & Tools |
+|---|---|
+| Operating Systems | Windows 10 |
+| Networking | TCP/IP, IPv4, DHCP, DNS, Default Gateway, ICMP |
+| Network Troubleshooting | Connectivity Testing, DNS Resolution, IP Configuration |
+| Command Line | CMD, PowerShell |
+| Windows Administration | System Information, Process Management, Windows Services |
+| Diagnostic Tools | Task Manager, Device Manager, Resource Monitor |
+| Scripting | Windows Batch Scripts (.bat) |
+| Documentation & Version Control | Markdown, Git, GitHub |
 
-The scenarios include practical assessments and controlled lab simulations. Each case study identifies its environment and scenario type to distinguish actual observations from simulated failures.
+## 📚 Windows Commands Reference
 
-## Skills & Technologies
+A dedicated technical reference covering useful Windows commands for IT Support and Help Desk troubleshooting.
 
-### Technical Skills
-- Windows Troubleshooting
-- Network Connectivity Diagnostics
-- TCP/IP Configuration
-- DNS Troubleshooting
-- DHCP Fundamentals
-- IP Addressing
-- Basic Windows Administration
-- Command-Line Troubleshooting
+The reference explains what each command does, when to use it, its syntax, practical examples, and how to interpret its output.
 
-### Tools & Technologies
-- Windows 10
-- Command Prompt (CMD)
-- `ipconfig`
-- `ping`
-- `nslookup`
-- Git & GitHub
+### Topics Covered
 
-## Troubleshooting Case Studies
+- **Network Configuration:** `ipconfig`, `ipconfig /all`, `ipconfig /release`, `ipconfig /renew`
+- **Connectivity Testing:** `ping`, `tracert`, `pathping`
+- **DNS Troubleshooting:** `nslookup`, `ipconfig /flushdns`
+- **Network Information:** `hostname`, `getmac`, `arp`, `route print`, `netstat`
+- **System Information:** `systeminfo`, `whoami`, `WMIC`, `Get-CimInstance`
+- **Process Management:** `tasklist`, `taskkill`, `Get-Process`
+- **Windows Services:** `Get-Service`
+- **Command-Line Environments:** CMD vs PowerShell
+- **Troubleshooting Workflows:** Practical command usage for common IT Support scenarios
 
-### Completed Case Studies
+➡️ **[Open Windows IT Support Commands Reference](commands-reference/README.md)**
+
+---
+
+## 🔧 Troubleshooting Case Studies
+
+This portfolio currently contains eight planned troubleshooting case studies covering common Windows and networking support scenarios.
+
+### ✅ Completed Cases
 
 | # | Case Study | Description |
 |---|---|---|
-| 01 | [Connectivity Baseline Assessment](troubleshooting/01-no-internet-connectivity/README.md) | Examining network configuration, gateway connectivity, public IP reachability, and DNS resolution. |
-| 02 | [DNS Resolution Issues](troubleshooting/02-dns-resolution-issues/README.md) | Simulating an unreachable DNS server and comparing DNS query results. |
-| 03 | [IP Address & DHCP Issues](troubleshooting/03-ip-address-and-dhcp-issues/README.md) | Inspecting IP configuration, DHCP status, APIPA addressing, and gateway connectivity. |
+| 01 | [Connectivity Baseline Assessment](troubleshooting/01-connectivity-baseline-assessment/README.md) | Examine network configuration and verify gateway, internet, and DNS connectivity. |
+| 02 | [DNS Resolution Issues](troubleshooting/02-dns-resolution-issues/README.md) | Investigate DNS resolution behavior and compare domain resolution with direct IP connectivity. |
+| 03 | [IP Address & DHCP Issues](troubleshooting/03-ip-address-and-dhcp-issues/README.md) | Examine IP configuration, DHCP settings, APIPA addresses, and gateway connectivity. |
+| 04 | [Slow Computer Performance](troubleshooting/04-slow-computer-performance/README.md) | Assess CPU usage, physical memory, disk space, and running processes. |
 
-### Planned Case Studies
+### 📌 Planned Cases
 
-| # | Case Study | Focus |
+| # | Case Study | Description |
 |---|---|---|
-| 04 | Slow Computer Performance | Basic system performance investigation |
-| 05 | Printer Troubleshooting | Printer connectivity and printing issues |
-| 06 | Windows User Account Issues | Local user accounts and login troubleshooting |
-| 07 | Shared Folder & Permissions | Windows file sharing and access permissions |
-| 08 | Windows Services Troubleshooting | Windows services investigation and management |
+| 05 | Printer Troubleshooting | Investigate common printer connectivity, driver, and printing issues. |
+| 06 | Windows User Account Issues | Explore local user account management and common login problems. |
+| 07 | Shared Folder & Permissions | Practice Windows file sharing and access permissions. |
+| 08 | Windows Services Troubleshooting | Investigate Windows services and their impact on system functionality. |
 
-## Repository Structure
+---
+
+## 🧪 Troubleshooting Methodology
+
+Each case study follows a structured troubleshooting workflow:
+
+1. **Problem Description** – Understand the reported issue or assessment objective.
+2. **Initial Investigation** – Collect relevant system and network information.
+3. **Diagnostic Tests** – Use appropriate commands and Windows diagnostic tools.
+4. **Findings** – Analyze the collected information and test results.
+5. **Root Cause Assessment** – Identify the likely cause when supported by evidence.
+6. **Resolution / Recommendations** – Document the applied fix or recommended next steps.
+7. **Verification** – Check whether the issue has been resolved, when applicable.
+8. **Evidence & Documentation** – Include relevant screenshots, outputs, and technical notes.
+
+### Practical Assessments vs Lab Simulations
+
+Not every case study represents an actual system failure.
+
+- **Practical Assessments:** Examine a working system, collect configuration information, and verify its current behavior.
+- **Lab Simulations:** Reproduce or simulate specific troubleshooting conditions in a controlled environment to demonstrate diagnostic techniques.
+
+Each case study identifies its approach and documents findings honestly. Simulated issues are not presented as real incidents, and a potential cause is not treated as a confirmed root cause without supporting evidence.
+
+---
+
+## 📂 Repository Structure
 
 ```text
 it-support-troubleshooting-portfolio/
 │
 ├── README.md
 │
+├── commands-reference/
+│   └── README.md
+│
 ├── troubleshooting/
+│   │
 │   ├── 01-connectivity-baseline-assessment/
 │   │   └── README.md
 │   │
@@ -80,40 +123,56 @@ it-support-troubleshooting-portfolio/
 │   │   ├── README.md
 │   │   └── ip-dhcp-diagnostic.bat
 │   │
-│   └── ...
+│   ├── 04-slow-computer-performance/
+│   │   ├── README.md
+│   │   └── performance-diagnostic.bat
+│   │
+│   ├── 05-printer-troubleshooting/
+│   ├── 06-windows-user-account-issues/
+│   ├── 07-shared-folder-and-permissions/
+│   └── 08-windows-services-troubleshooting/
 │
 ├── screenshots/
-│   └── ...
 │
 └── .gitignore
 ```
 
-## Evidence & Documentation
+---
 
-Screenshots and command outputs are included in the relevant case studies to document the investigation process and observed results.
+## 📸 Evidence & Documentation
 
-Sensitive information is excluded or redacted before publishing evidence.
+Screenshots and diagnostic outputs are included in the relevant case studies to demonstrate the investigation process and support documented findings.
 
-## Project Approach
+Evidence is reviewed before publication. Sensitive information such as device identifiers and MAC addresses is redacted where appropriate, while retaining the technical information needed to understand the results.
 
-This portfolio focuses on practical learning and technical documentation rather than theoretical descriptions alone.
+---
 
-The troubleshooting exercises are performed in controlled environments, and findings are documented based on actual test results.
+## 📈 Project Progress
 
-No professional work experience is implied by these lab exercises.
+<details>
+<summary>Current progress: 4 of 8 case studies completed (50%)</summary>
 
-## Project Progress
+- [x] 01 – Connectivity Baseline Assessment
+- [x] 02 – DNS Resolution Issues
+- [x] 03 – IP Address & DHCP Issues
+- [x] 04 – Slow Computer Performance
+- [ ] 05 – Printer Troubleshooting
+- [ ] 06 – Windows User Account Issues
+- [ ] 07 – Shared Folder & Permissions
+- [ ] 08 – Windows Services Troubleshooting
 
-**Current milestone:** Initial Troubleshooting Collection
+</details>
 
-**Completed:** 3 of 8 planned case studies.
+This portfolio is continuously updated as new troubleshooting scenarios, practical exercises, and technical documentation are completed.
 
-**Remaining:** 5 case studies.
+---
 
-This repository will be updated as additional troubleshooting scenarios and practical exercises are completed.
+## 👨‍💻 Author
 
-## Author
+**IT Support & Help Desk Enthusiast**
 
-**Ahmed Shahin**
+Focused on developing practical skills in Windows troubleshooting, networking fundamentals, and technical support.
 
-GitHub: [ahmedshahin12347](https://github.com/ahmedshahin12347)
+- **GitHub:** [ahmedshahin12347](https://github.com/ahmedshahin12347)
+
+---
