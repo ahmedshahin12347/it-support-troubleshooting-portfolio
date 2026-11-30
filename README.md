@@ -47,7 +47,7 @@ The scenarios include practical assessments and controlled lab simulations. Each
 
 | # | Case Study | Description |
 |---|---|---|
-| 01 | [Connectivity Baseline Assessment](troubleshooting/01-connectivity-baseline-assessment/README.md) | Examining network configuration, gateway connectivity, public IP reachability, and DNS resolution. |
+| 01 | [Connectivity Baseline Assessment](troubleshooting/01-no-internet-connectivity/README.md) | Examining network configuration, gateway connectivity, public IP reachability, and DNS resolution. |
 | 02 | [DNS Resolution Issues](troubleshooting/02-dns-resolution-issues/README.md) | Simulating an unreachable DNS server and comparing DNS query results. |
 | 03 | [IP Address & DHCP Issues](troubleshooting/03-ip-address-and-dhcp-issues/README.md) | Inspecting IP configuration, DHCP status, APIPA addressing, and gateway connectivity. |
 
